@@ -1,0 +1,471 @@
+body { background: #f5f7fa; color: #1a1a1a; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+[data-bs-theme="dark"] body { background: #12161f; color: #e9ecef; }
+.nav-hotel { background: #003580; }
+.booking-hero { background: linear-gradient(120deg, #003580 0%, #0057b8 100%); color: #fff; }
+.search-bar-box {
+  background: #febb02;
+  padding: 4px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+.search-bar-inner { background: #fff; border-radius: 7px; }
+[data-bs-theme="dark"] .search-bar-inner { background: #1e2430; }
+.room-art {
+  height: 165px;
+  background: linear-gradient(135deg, #003580, #006ce4);
+  display: flex;
+  align-items: end;
+  padding: 16px;
+  color: #fff;
+  font-weight: 700;
+}
+.room-art span {
+  background: rgba(255, 255, 255, 0.92);
+  color: #003580;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+.price { color: #003580; }
+[data-bs-theme="dark"] .price { color: #6ea8fe; }
+.price small { font-size: .75rem; color: #697586; font-weight: 400; }
+.stat-card {
+  background: var(--bs-body-bg);
+  border-radius: 12px;
+  padding: 18px;
+  border-left: 4px solid #006ce4;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  height: 100%;
+}
+.stat-card h3 { font-weight: 700; margin: 6px 0 0; }
+.loyalty-banner { background: #003580; color: #fff; }
+.loyalty-card-lock { opacity: 0.65; }
+.map-preview-box {
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bs-body-bg);
+}
+.btn-booking { background: #006ce4; border-color: #006ce4; color: #fff; }
+.btn-booking:hover { background: #0057b8; border-color: #0057b8; color: #fff; }
+.card-hover { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.card-hover:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 53, 128, 0.12) !important; }
+.voucher-header { background: linear-gradient(120deg, #003580, #006ce4); color: #fff; }
+
+/* Make Django form.as_p inputs clean and full-width automatically */
+form p input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file]),
+form p select,
+form p textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.95rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.5rem;
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  margin-top: 0.25rem;
+}
+form p input:focus, form p select:focus, form p textarea:focus {
+  outline: none;
+  border-color: #006ce4;
+  box-shadow: 0 0 0 0.2rem rgba(0, 108, 228, 0.18);
+}
+form p label { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.15rem; }
+
+.resort-hero {
+  background:
+    linear-gradient(90deg, rgba(10, 28, 48, 0.82) 0%, rgba(12, 54, 82, 0.55) 55%, rgba(15, 76, 108, 0.35) 100%),
+    linear-gradient(135deg, #0b3954 0%, #087e8b 50%, #1d5b79 100%);
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  border-radius: 12px;
+}
+.resort-hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -0.02em;
+}
+.editorial-heading {
+  font-family: Georgia, "Times New Roman", serif;
+}
+.need-to-know-row {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+  padding: 0.65rem 0;
+}
+
+.admin-shell { min-height: calc(100vh - 110px); }
+.admin-sidebar {
+  background: #0b192c;
+  color: #cbd5e1;
+  border-radius: 14px;
+  padding: 18px 14px;
+}
+.admin-sidebar .side-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.admin-sidebar .side-link:hover,
+.admin-sidebar .side-link.active {
+  background: #1e293b;
+  color: #fff;
+}
+.admin-plus-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  cursor: pointer;
+}
+.admin-plus-btn:hover { background: #006ce4; border-color: #006ce4; }
+.admin-kpi-card {
+  background: var(--bs-body-bg);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  height: 100%;
+}
+
+/* Prominent red validation errors */
+ul.errorlist {
+  list-style: none;
+  margin: 0.4rem 0 0.75rem 0;
+  padding: 0.55rem 0.85rem;
+  background-color: #f8d7da;
+  color: #b02a37;
+  border: 1px solid #f1aeb5;
+  border-left: 4px solid #dc3545;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+[data-bs-theme="dark"] ul.errorlist {
+  background-color: #2c0b0e;
+  color: #ea868f;
+  border-color: #842029;
+}
+
+#roomMainForm input[type=text], #roomMainForm input[type=number], #roomMainForm select, #roomMainForm textarea {
+  display: block; width: 100%; padding: 0.48rem 0.75rem; border: 1px solid #ced4da; border-radius: 0.5rem;
+  background-color: var(--bs-body-bg); color: var(--bs-body-color);
+}
+
+.hotel-hero-banner {
+  background:
+    linear-gradient(110deg, rgba(0, 34, 79, 0.78) 0%, rgba(0, 53, 128, 0.52) 55%, rgba(0, 53, 128, 0.35) 100%),
+    url("/static/hotel/hero-beach.jpg") center center / cover no-repeat;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.hotel-trust-strip {
+  background: var(--bs-body-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 53, 128, 0.08);
+}
+.room-art-modern {
+  height: 260px;
+  background: linear-gradient(135deg, #002b66 0%, #004c9e 60%, #006ce4 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  color: #fff;
+}
+.amenity-tile {
+  background: var(--bs-body-bg);
+  border: 1px solid rgba(0, 108, 228, 0.14);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dual-range-wrap {
+  position: relative;
+  height: 30px;
+}
+.dual-range-track {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 5px;
+  transform: translateY(-50%);
+  background: #dee2e6;
+  border-radius: 999px;
+}
+.dual-range-fill {
+  position: absolute;
+  top: 50%;
+  height: 5px;
+  transform: translateY(-50%);
+  background: #006ce4;
+  border-radius: 999px;
+}
+.dual-range-wrap input[type=range] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 30px;
+  margin: 0;
+  background: none;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.dual-range-wrap input[type=range]::-webkit-slider-thumb {
+  pointer-events: auto;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #003580;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+.dual-range-wrap input[type=range]::-moz-range-thumb {
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #003580;
+  cursor: pointer;
+}
+
+/* === BOMBOM Business Micro-Interactions === */
+@keyframes bombomFadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bombomSlideDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body, .card, .search-bar-inner, .stat-card, .admin-kpi-card {
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+}
+
+@keyframes bombomFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+main.container {
+  animation: bombomFadeIn 0.22s ease;
+}
+
+.alert {
+  animation: bombomSlideDown 0.22s ease both;
+}
+
+.dropdown-menu.show {
+  animation: bombomFadeUp 0.16s ease both;
+}
+
+.btn {
+  transition: transform 0.14s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.btn-booking:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 108, 228, 0.28);
+}
+
+.card-hover {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 53, 128, 0.14) !important;
+}
+.card-hover img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card-hover:hover img {
+  transform: scale(1.03);
+}
+
+.stat-card, .admin-kpi-card, .amenity-tile {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.stat-card:hover, .admin-kpi-card:hover, .amenity-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 53, 128, 0.1);
+}
+
+.admin-sidebar .side-link {
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+.admin-sidebar .side-link:hover {
+  transform: translateX(3px);
+}
+
+.table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* === BOMBOM Admin Dashboard Global UI Polish === */
+.admin-shell {
+  padding-top: 4px;
+}
+.admin-sidebar {
+  background: linear-gradient(180deg, #0b192c 0%, #0f2544 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px 14px;
+}
+@media (min-width: 992px) {
+  .admin-sidebar {
+    position: sticky;
+    top: 18px;
+  }
+}
+.admin-sidebar .side-link.active {
+  background: linear-gradient(90deg, #006ce4 0%, #0057b8 100%);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 108, 228, 0.35);
+}
+.admin-shell .card {
+  border-radius: 14px;
+  border: 1px solid rgba(0, 53, 128, 0.08) !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05) !important;
+}
+[data-bs-theme="dark"] .admin-shell .card {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+.admin-kpi-card {
+  border-radius: 14px;
+  border: 1px solid rgba(0, 53, 128, 0.08);
+  border-top: 3px solid #006ce4;
+  padding: 16px 18px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+.admin-kpi-value {
+  font-size: 1.38rem;
+  white-space: nowrap;
+  letter-spacing: -0.02em;
+}
+.admin-shell .table thead th {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  background-color: rgba(0, 53, 128, 0.03);
+  border-bottom-width: 1px;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+[data-bs-theme="dark"] .admin-shell .table thead th {
+  color: #94a3b8;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+.admin-shell .table tbody td {
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+.admin-shell .table tbody tr:hover {
+  background-color: rgba(0, 108, 228, 0.03);
+}
+
+/* === BOMBOM Animated Promo Banner === */
+@keyframes bombomBannerGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes bombomMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes bombomGlowPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(254, 187, 2, 0.45); }
+  50% { box-shadow: 0 0 0 8px rgba(254, 187, 2, 0); }
+}
+.bombom-promo-banner {
+  background: linear-gradient(120deg, #002b66, #003580, #006ce4, #004c9e);
+  background-size: 220% 220%;
+  animation: bombomBannerGradient 9s ease infinite;
+  border-radius: 14px;
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+.bombom-promo-badge {
+  background: #febb02;
+  color: #0b192c;
+  animation: bombomGlowPulse 2.4s infinite;
+}
+.bombom-marquee-viewport {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+.bombom-marquee-track {
+  display: inline-flex;
+  gap: 2.5rem;
+  animation: bombomMarquee 24s linear infinite;
+}
+.bombom-promo-banner:hover .bombom-marquee-track {
+  animation-play-state: paused;
+}
+
+/* === BOMBOM Dark Mode Contrast Polish === */
+[data-bs-theme="dark"] .bg-success-subtle,
+[data-bs-theme="dark"] .badge.bg-success-subtle {
+  background-color: rgba(25, 135, 84, 0.25) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(117, 183, 152, 0.35);
+}
+[data-bs-theme="dark"] .bg-danger-subtle,
+[data-bs-theme="dark"] .badge.bg-danger-subtle {
+  background-color: rgba(220, 53, 69, 0.25) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(234, 134, 143, 0.35);
+}
+[data-bs-theme="dark"] .bg-primary-subtle,
+[data-bs-theme="dark"] .badge.bg-primary-subtle {
+  background-color: rgba(13, 110, 253, 0.25) !important;
+  color: #6ea8fe !important;
+}
+[data-bs-theme="dark"] .btn-outline-primary {
+  color: #6ea8fe;
+  border-color: #6ea8fe;
+}
+[data-bs-theme="dark"] .btn-outline-primary:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: #fff;
+}
